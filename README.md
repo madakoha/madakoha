@@ -1,11 +1,9 @@
 <div align="center">
 
-![](https://i.postimg.cc/rwHrFPrm/xcvsxxc.png)
+![](https://file.garden/axgc0waq28hqS5Kp/1/dsfsdf.png)
 
-dni under 18, i dont engage in discourse 
-
-[rentry](https://rentry.co/loIcow) / [listography](https://listography.com/perfectcircle) / [send me a msg](https://mikejima.atabook.org/) 
-
-in love with kuro kiryu int if u are literally him
+<div align="center">
+  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=100&color=E4CADB&multiline=true&width=435&lines=i'm+never+gonna+dance+again+.+.;.+.+guilty+feet+have+got+no+rhythm!+)](https://git.io/typing-svg)
 
 </div>
