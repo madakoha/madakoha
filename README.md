@@ -2,6 +2,8 @@
 
 ![](https://komarev.com/ghpvc/?username=madakoha&style=plastic&color=A899AF&label=cowboys+and+angels&abbreviated=true)
 
+ [新](https://doro.atabook.org)book
+
 ![](https://file.garden/axgc0waq28hqS5Kp/1/dsfsdf.png)
 
 <div align="center">
